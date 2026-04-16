@@ -40,3 +40,20 @@
 .read-the-docs {
   color: #888;
 }
+body {
+  font-family: Arial;
+  margin: 0;
+  display: flex;
+  justify-content: center;   /* horizontal center */
+  align-items: center;       /* vertical center */
+  height: 100vh;             /* full screen height */
+}
+
+#root {
+  text-align: center;
+}
+
+input, button {
+  border-radius: 5px;
+  padding: 8px;
+}
